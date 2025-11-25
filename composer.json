@@ -1,0 +1,23 @@
+{
+  "name": "diogodourado/smartlife-control-php",
+  "description": "SDK PHP para integrar e controlar dispositivos Smart Life (Tuya Cloud).",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Diogodourado\\Smartlife\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0",
+    "ext-json": "*",
+    "ext-hash": "*",
+    "ext-curl": "*"
+  },
+  "authors": [
+    {
+      "name": "Diogo Dourado",
+      "email": "diogo@dourado.net"
+    }
+  ]
+}
